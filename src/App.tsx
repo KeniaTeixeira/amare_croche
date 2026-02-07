@@ -9,6 +9,7 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/detalhes" element={<Detalhes />} />
         <Route path="/colecao" element={<Colecao />} />
+        <Route path="/personalizar" element={<Personalize />} />
       </Routes>
     </BrowserRouter>
   );
